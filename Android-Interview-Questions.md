@@ -1,5 +1,32 @@
 
 # AndroidInterview-Questions
+##  What is the problem with java thread?
+
+Java threads are one-time use only and die after executing its run method.
+
+## Can we improve upon it?
+
+The Thread is a double edged sword. We can speed up the execution by distributing the tasks among threads of execution, but can also slow it down when threads are in excess. Thread creation in itself is an overhead. So, the best option is to have an optimum number of threads and reuse them for tasks execution.
+
+## Model for thread reusability:
+
+* The thread is kept alive, in a loop via it’s run() method.
+* The task is executed serially by that thread and is maintained in a queue (MessageQueue).
+* The thread must be terminated when done.
+* What is the Android’s way of doing it?
+
+### The above model is implemented in the Android via Looper, Handler, and HandlerThread.
+
+* **MessageQueue** is a queue that has tasks called messages which should be processed.
+
+* **Handler** enqueues task in the MessageQueue using Looper and also executes them when the task comes out of the MessageQueue.
+* **Looper** is a worker that keeps a thread alive, loops through MessageQueue and sends messages to the corresponding handler to process.
+* Finally Thread gets terminated by calling Looper’s quit() method.
+* One thread can have only one unique Looper and can have many unique Handlers associated with it.
+
+## Creating Looper and MessageQueue for a Thread:
+
+* A thread gets a Looper and MessageQueue by calling Looper.prepare() after its running. Looper.prepare() identifies the calling thread, creates a Looper and MessageQueue object and associate the thread with them in ThreadLocal storage class. Looper.loop() must be called to start the associated looper. Similarly, the looper must be terminated explicitly through looper.quit()
 
 ### What is AsyncTask and tell me about its methods
 
@@ -65,7 +92,7 @@ https://stackoverflow.com/questions/477572/strange-out-of-memory-issue-while-loa
 This is an API for scheduling various types of jobs against the framework that will be executed in your application's own process.<br>
 <br>
 ## Job Info <br>
-JobInfo for more description of the types of jobs that can be run and how to construct them. You will construct these JobInfo objects and pass them to the JobScheduler with schedule(JobInfo). When the criteria declared are met, the system will execute this job on your application's JobService. You identify the service component that implements the logic for your job when you construct the JobInfo using JobInfo.Builder(int, android.content.ComponentName).
+JobInfo for more description of the types of jobs that can be run and how to construct them. You will construct these JobInfo objects and pass them to the JobScheduler with the schedule(JobInfo). When the criteria declared are met, the system will execute this job on your application's JobService. You identify the service component that implements the logic for your job when you construct the JobInfo using JobInfo.Builder(int, android.content.ComponentName).
 Code: 
 
 
