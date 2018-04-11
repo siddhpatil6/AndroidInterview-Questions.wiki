@@ -13,7 +13,8 @@ The Thread is a double edged sword. We can speed up the execution by distributin
 * The thread is kept alive, in a loop via it’s run() method.
 * The task is executed serially by that thread and is maintained in a queue (MessageQueue).
 * The thread must be terminated when done.
-* What is the Android’s way of doing it?
+
+## What is the Android’s way of doing it?
 
 ### The above model is implemented in the Android via Looper, Handler, and HandlerThread.
 
