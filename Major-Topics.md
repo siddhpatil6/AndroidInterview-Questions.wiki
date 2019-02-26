@@ -80,5 +80,5 @@ This method returns the MIME type of the data at the given URI.
 ![](https://www.javatpoint.com/images/thread-life-cycle.png)
 
 # Version Issues
-1.Background Execution Limits
+1.Background Execution Limits <br>
 Background Execution limit is handled by Job Scheduler so it can start service again and it can keep service active whenever needed.
