@@ -44,3 +44,15 @@ Generally speaking, broadcasts can be used as a messaging system across apps and
 
 https://www.youtube.com/watch?time_continue=216&v=vBjTXKpaFj8
 
+# LifeCycle of Service
+![](https://javatutorial.net/wp-content/uploads/2017/08/service_lifecycle.png)
+
+# LifeCycle Of Activity
+![](https://developer.android.com/guide/components/images/activity_lifecycle.png)
+
+# LifeCycle of Fragment
+![](https://www.tutorialspoint.com/android/images/fragment.jpgg)
+
+
+LifeCycle of Thread
+![](https://www.javatpoint.com/images/thread-life-cycle.png)
