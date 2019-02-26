@@ -51,8 +51,8 @@ https://www.youtube.com/watch?time_continue=216&v=vBjTXKpaFj8
 ![](https://developer.android.com/guide/components/images/activity_lifecycle.png)
 
 # LifeCycle of Fragment
-![](https://www.tutorialspoint.com/android/images/fragment.jpgg)
+![](https://www.tutorialspoint.com/android/images/fragment.jpg)
 
 
-LifeCycle of Thread
+# LifeCycle of Thread
 ![](https://www.javatpoint.com/images/thread-life-cycle.png)
