@@ -42,6 +42,26 @@ Apps can register to receive specific broadcasts. When a broadcast is sent, the 
 
 Generally speaking, broadcasts can be used as a messaging system across apps and outside of the normal user flow. However, you must be careful not to abuse the opportunity to respond to broadcasts and run jobs in the background that can contribute to a slow system performance, as described in the following video.
 
+Types of Broadcasts
+There are two types of broadcasts received by receivers and they are:
+
+## 1. Normal Broadcasts:
+
+These are asynchronous broadcasts.
+Receivers of this type of broadcasts may run in any order, sometimes altogether.
+This is efficient.
+Receivers cannot use the result.
+They cannot abort the included APIs.
+These broadcasts are sent with Context.sendBroadcast
+## 2. Ordered Broadcasts
+
+These are synchronous broadcasts.
+One broadcast is delivered to one receiver at a time.
+Receivers can use the result. In fact as each receiver executes, result is passed to next receiver.
+Receiver can abort the broadcast and hence no broadcast is received by other receivers.
+The order of receivers is managed and controlled by the attribute android:priority in corresponding intent-filter.
+If receivers will have same priority then they may run in any order.
+
 https://www.youtube.com/watch?time_continue=216&v=vBjTXKpaFj8
 
 # What is Content Provider?
