@@ -56,3 +56,7 @@ https://www.youtube.com/watch?time_continue=216&v=vBjTXKpaFj8
 
 # LifeCycle of Thread
 ![](https://www.javatpoint.com/images/thread-life-cycle.png)
+
+# Version Issues
+1.Background Execution Limits
+Background Execution limit is handled by Job Scheduler so it can start service again and it can keep service active whenever needed.
