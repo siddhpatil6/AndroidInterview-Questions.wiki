@@ -60,7 +60,7 @@ This method inserts a new record into the content provider.
 ### delete() 
 This method deletes an existing record from the content provider.
 
-# update() 
+### update() 
 This method updates an existing record from the content provider.
 
 ### getType() 
