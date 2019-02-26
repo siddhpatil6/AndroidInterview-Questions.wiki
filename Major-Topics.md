@@ -88,3 +88,4 @@ Background Execution limit is handled by Job Scheduler so it can start service a
 # OOPs Concept
 
 # Difference between abstract class and Interface ?
+![](https://github.com/siddhpatil6/AndroidInterview-Questions/blob/master/abstractInterface.png)
