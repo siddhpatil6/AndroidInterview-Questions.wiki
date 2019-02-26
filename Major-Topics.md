@@ -44,6 +44,28 @@ Generally speaking, broadcasts can be used as a messaging system across apps and
 
 https://www.youtube.com/watch?time_continue=216&v=vBjTXKpaFj8
 
+# What is Content Provider?
+A content provider component supplies data from one application to others on request. Such requests are handled by the methods of the ContentResolver class.
+A content provider can use different ways to store its data and the data can be stored in a database, in files, or even over a network.
+
+### onCreate() 
+This method is called when the provider is started.
+
+### query() 
+This method receives a request from a client. The result is returned as a Cursor object.
+
+### insert() 
+This method inserts a new record into the content provider.
+
+### delete() 
+This method deletes an existing record from the content provider.
+
+# update() 
+This method updates an existing record from the content provider.
+
+### getType() 
+This method returns the MIME type of the data at the given URI.
+
 # LifeCycle of Service
 ![](https://javatutorial.net/wp-content/uploads/2017/08/service_lifecycle.png)
 
